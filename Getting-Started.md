@@ -1,4 +1,4 @@
-Infineon's I2S microphone solutions require no additional software library and can communicate directly with your target device using the [Inter-IC Sound protocol](https://en.wikipedia.org/wiki/I%C2%B2S).
+Infineon's I2S microphone solutions can communicate directly with your target device using the [Inter-IC Sound protocol](https://en.wikipedia.org/wiki/I%C2%B2S).
 
 For very common frameworks we provide **easy step-by-step Getting Started guides** for software and hardware setup:
 
