@@ -85,8 +85,10 @@ As a final check run
 ```
 arecord -l
 ```
-If a device named `sndrpii2scard` or similar is listed everything worked as expected.
+if a device named `sndrpii2scard` or similar is listed everything worked as expected.
 
 **Your Raspberry Pi is now ready to work with I2S devices.**
 
-To continue, check out [this page](Raspberry-Pi-Application-Examples) for application examples.
+## Next Steps
+
+Check out [this page](Raspberry-Pi-Application-Examples) for application examples.
