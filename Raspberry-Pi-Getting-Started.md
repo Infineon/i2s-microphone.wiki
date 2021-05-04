@@ -77,8 +77,11 @@ sudo pip3 install --upgrade adafruit-python-shell
 wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/i2smic.py
 sudo python3 i2smic.py
 ```
+and follow the instructions given in the script. 
 
-and follow the instructions given in the script. Make sure to **reboot** after running the script.
+The script will ask `Auto load module at boot? [y/n]`. Please confirm with `y`.
+
+Make sure to **reboot** after running the script.
 
 ### Final Check
 As a final check run
