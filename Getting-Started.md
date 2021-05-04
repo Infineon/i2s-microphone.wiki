@@ -4,11 +4,11 @@ For very common frameworks we provide **easy step-by-step Getting Started guides
 
 <table>
     <tr>
-        <td><a href="RPi-Get-Started"><b>Raspberry Pi</b></td>
+        <td><a href="Raspberry-Pi-Getting-Started"><b>Raspberry Pi</b></td>
         <td>Getting started on Raspberry Pi boards.</td>
     </tr>
     <tr>
-        <td><a href="Ino-Get-Started"><b>Arduino</b></td>
+        <td><a href="Arduino-Getting-Started"><b>Arduino</b></td>
         <td>Getting started on Arduino and compatible hardware with I2S interface.</td>
     </tr>
 </table>
