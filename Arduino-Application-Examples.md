@@ -1,0 +1,1 @@
+Please navigate to [this repository](https://github.com/Infineon/IM69D130-Microphone-Shield2Go) for an Arduino Getting Started guide and basic application examples.
