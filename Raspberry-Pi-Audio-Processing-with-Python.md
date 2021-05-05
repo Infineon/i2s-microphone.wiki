@@ -22,7 +22,7 @@ python3 -m pip install --user scipy
 ```
 
 ## Running the example
-You can find the example in [this](https://github.com/Infineon/i2s-microphone) GitHub repo at `application_examples/audio_processing/basic_audio_processing.py`.
+You can find the example in [this](https://github.com/Infineon/i2s-microphone) GitHub repo at `application_examples/raspberrypi/audio_processing/basic_audio_processing.py`.
 
 Before running the examples please open it and read the comments to understand what it does.
 You can run the example by typing
