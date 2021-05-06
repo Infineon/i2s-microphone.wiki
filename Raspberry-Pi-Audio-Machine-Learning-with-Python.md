@@ -8,7 +8,7 @@ The first step is to go through [this guide](Raspberry-Pi-Getting-Started) and m
 ### Apt Packages
 For the required Pip packages ATLAS, PortAudio and the ALSA development package are required:
 ```
-sudo apt-get install libatlas-base-dev libportaudio2 libasound-dev llvm
+sudo apt-get install libatlas-base-dev libportaudio2 libasound-dev llvm libsndfile-dev
 ```
 
 ### Pip Packages
