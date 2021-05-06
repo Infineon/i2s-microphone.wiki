@@ -8,7 +8,7 @@ The first step is to go through [this guide](Raspberry-Pi-Getting-Started) and m
 ### Apt Packages
 For the required Pip packages ATLAS, PortAudio and the ALSA development package are required:
 ```
-sudo apt-get install libatlas-base-dev libportaudio2 libasound-dev
+sudo apt-get install libatlas-base-dev libportaudio2 libasound-dev llvm-9
 ```
 
 ### Pip Packages
@@ -29,6 +29,11 @@ python3 -m pip install --user pandas
 
 ```
 python3 -m pip install --user sklearn
+```
+
+```
+LLVM_CONFIG=llvm-config-9 python3 -m pip install --user llvmlite
+python3 -m pip install --user surfboard
 ```
 
 ## Running the example
