@@ -33,6 +33,7 @@ python3 -m pip install --user sklearn
 
 ```
 LLVM_CONFIG=llvm-config python3 -m pip install --user surfboard
+python3 -m pip install --user librosa
 ```
 
 ## Running the example
