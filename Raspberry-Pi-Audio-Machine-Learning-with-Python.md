@@ -39,7 +39,7 @@ python3 -m pip install --user sklearn
 ```
 
 ## Running the example
-You can find the example in [this](https://github.com/Infineon/i2s-microphone) GitHub repo at `application_examples/raspberrypi/machine_learning/basic_classification.py`.
+You can find the example in [this](https://github.com/Infineon/i2s-microphone) GitHub repo at `application_examples/raspberrypi/machine_learning/basic_classification.py`. To run the example, please clone the repository locally on your Raspberry Pi.
 
 Before running the examples please [open it](https://github.com/Infineon/i2s-microphone/blob/master/application_examples/raspberrypi/machine_learning/basic_classification.py) and read the comments to understand what it does.
 You can run the example by typing
