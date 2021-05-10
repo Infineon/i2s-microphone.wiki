@@ -2,12 +2,8 @@
 
 <table>
     <tr>
-        <td><a href="Raspberry-Pi-Audio-Recording"><b>Audio recording</b></td>
-        <td>A basic audio recording example with minimal post processing.</td>
-    </tr>
-    <tr>
         <td><a href="Raspberry-Pi-Audio-Processing-with-Python"><b>Audio processing with Python</b></td>
-        <td>Basic audio processing workflow with Python.</td>
+        <td>A basic audio recording example with minimal post processing.</td>
     </tr>
 </table>
 
