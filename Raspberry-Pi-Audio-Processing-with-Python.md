@@ -1,7 +1,7 @@
 In this tutorial you learn how to do basic audio processing with our I2S microphones and Python.
 
 ## Requirements
-The first step is to go through [this guide](Raspberry-Pi-Getting-Started) and make sure that I2S is running on your Raspberry Pi and that the I2S microphone is connected.
+The first step is to go through [this guide](Raspberry-Pi-Getting-Started) and make sure that I2S is running on your Raspberry Pi and the I2S microphone is connected.
 
 ### Apt Packages
 For the required Pip packages ATLAS, PortAudio and the ALSA development package are required:
@@ -22,9 +22,9 @@ python3 -m pip install --user scipy
 ```
 
 ## Running the example
-You can find the example in [this](https://github.com/Infineon/i2s-microphone) GitHub repo at `application_examples/raspberrypi/audio_processing/basic_audio_processing.py`.
+You can find the example in [this](https://github.com/Infineon/i2s-microphone) GitHub repo at `application_examples/raspberrypi/audio_processing/basic_audio_processing.py`. To run the example, please clone the repository locally on your Raspberry Pi.
 
-Before running the examples please open it and read the comments to understand what it does.
+Before running the example please open it and read the comments to understand what it does.
 You can run the example by typing
 ```
 python3 basic_audio_processing.py
