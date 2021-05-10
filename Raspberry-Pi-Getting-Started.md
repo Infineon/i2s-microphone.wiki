@@ -56,7 +56,7 @@ Now insert the microSD card into your Raspberry Pi and connect the power supply 
 
 ## Software Installation
 
-To enable I2S on your Raspberry Pi you have to follow a few installation steps. We recommend to follow [this excellent guide](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test) by Adafruit. The following steps are taken from this guide:
+To enable I2S on your Raspberry Pi you have to follow a few installation steps. We recommend to follow [this guide](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test) by Adafruit. The following steps are taken from this guide:
 
 ### Update your Raspberry Pi
 ```
