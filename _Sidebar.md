@@ -7,7 +7,6 @@
 <a href="Application-Examples"><b>3. Application Examples</b></a><br>
  > <a href="Arduino-Application-Examples">Arduino</a><br>
  > <a href="Raspberry-Pi-Application-Examples">Raspberry Pi</a><br>
-    - <a href="Raspberry-Pi-Audio-Recording">Audio Recording</a><br>
     - <a href="Raspberry-Pi-Audio-Processing-with-Python">Basic Audio Processing (Python)</a><br>
     - <a href="Raspberry-Pi-Audio-Machine-Learning-with-Python">Audio Machine Learning (Python)</a><br>
     - <a href="Raspberry-Pi-Audio-Machine-Learning-with-Edge-Impulse">Audio Machine Learning (Edge Impulse)</a><br>
