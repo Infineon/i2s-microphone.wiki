@@ -2,7 +2,7 @@ In this tutorial you learn how to do use our I2S microphones and Python to fulfi
 For audio recording we use the [python-sounddevice](https://python-sounddevice.readthedocs.io/en/0.4.1/) library, for processing we use [SciPy](https://www.scipy.org/) and feature extraction is done using [librosa](https://librosa.org/). [Pandas](https://pandas.pydata.org/) is used to prepare the audio dataset. The Machine Learning model itself comes from Python's [scikit-learn](https://scikit-learn.org/stable/) library.
 
 ## Requirements
-The first step is to go through [this guide](Raspberry-Pi-Getting-Started) and make sure that I2S is running on your Raspberry Pi and that the I2S microphone is connected.
+The first step is to go through [this guide](Raspberry-Pi-Getting-Started) and make sure that I2S is running on your Raspberry Pi and the I2S microphone is connected.
 
 ### Apt Packages
 For the required Pip packages ATLAS, PortAudio and the ALSA development package are required:
