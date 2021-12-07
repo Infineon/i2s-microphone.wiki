@@ -14,7 +14,10 @@ Edge Impulse is very [well documented](https://docs.edgeimpulse.com/docs). Read 
 ### Add your Raspberry Pi as Edge Impulse device
 The Raspberry Pi with our I2S microphone can be added as an input device for your Edge Impulse project. Please follow [this guide](https://docs.edgeimpulse.com/docs/raspberry-pi-4) to understand how this can be done.
 
-- Run the `edge-impulse-linux` command with the `--disable-camera` option.
+- Run the `edge-impulse-linux` command with the `--disable-camera` option:
+```
+edge-impulse-linux --disable-camera
+```
 - Use the arrow up/down keys to select `snd_rpi_i2s_car - snd_rpi_i2s_card` as microphone.
 
 ### Get started
