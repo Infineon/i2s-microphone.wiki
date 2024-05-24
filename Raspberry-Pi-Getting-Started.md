@@ -90,6 +90,20 @@ arecord -l
 ```
 if a device named `sndrpii2scard` or similar is listed everything worked as expected.
 
+Let's now test if audio recording works as expected. We can record an audio sample with this command:
+```
+arecord -D plughw:1 -c2 -r 48000 -f S32_LE -t wav -V stereo test.wav
+```
+
+By default, the sound level of the recording is very low, but so is the noise, hence you can easily amplify the output file e.g. using [sox](http://sox.sourceforge.net/):
+
+```
+sudo apt-get install sox
+sox test.wav test_norm.wav --norm=0 trim 10
+```
+
+`--norm=0` normalizes the output file to 0 dB and `trim 10` cuts the first 10 seconds of the audio file. This is recommended if you get a clipping peak in the beginning of the recording, because otherwise the normalization does not work correctly.
+
 **Your Raspberry Pi is now ready to work with I2S devices.**
 
 ## Next Steps
